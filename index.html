@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>DigitalStore - Produits Digitaux</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-store"></i>
+                <h1>DigitalStore</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#ebooks">Ebooks</a></li>
+                    <li><a href="#templates">Templates</a></li>
+                    <li><a href="#formations">Formations</a></li>
+                    <li><a href="#logiciels">Logiciels</a></li>
+                    <li><a href="#musique">Musique</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </nav>
+            <div class="contact-header">
+                <a href="tel:+261388517134" class="btn-contact">
+                    <i class="fas fa-phone"></i> 
+                    <span>038 85 171 34</span>
+                </a>
+            </div>
+            <div class="menu-toggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Votre boutique de produits digitaux</h2>
+            <p>Découvrez notre sélection d'ebooks, templates, formations et bien plus encore.</p>
+            <div class="hero-buttons">
+                <a href="#produits" class="btn-primary">Voir les produits</a>
+                <a href="#contact" class="btn-secondary">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="produits" class="products">
+        <div class="container">
+            <h2>Nos Produits</h2>
+            
+            <!-- Ebooks -->
+            <div id="ebooks" class="category">
+                <h3><i class="fas fa-book"></i> Ebooks & Guides PDF</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Ebook+Marketing" alt="Guide marketing digital" loading="lazy">
+                            <span class="badge">PDF</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Guide complet du marketing digital</h4>
+                            <p>Stratégies pour booster votre présence en ligne</p>
+                            <div class="product-footer">
+                                <span class="price">15 000 Ar</span>
+                                <button class="btn-buy" data-product="Guide marketing digital">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Ebook+IA" alt="Création contenu IA" loading="lazy">
+                            <span class="badge">PDF</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Création de contenu IA</h4>
+                            <p>Utilisez l'IA pour générer du contenu efficace</p>
+                            <div class="product-footer">
+                                <span class="price">12 000 Ar</span>
+                                <button class="btn-buy" data-product="Création contenu IA">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Ebook+Freelance" alt="Guide freelance" loading="lazy">
+                            <span class="badge">PDF</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Freelance : Débuter et réussir</h4>
+                            <p>Guide pour lancer votre carrière freelance</p>
+                            <div class="product-footer">
+                                <span class="price">10 000 Ar</span>
+                                <button class="btn-buy" data-product="Guide freelance">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Ebook+Reseaux" alt="Réseaux sociaux" loading="lazy">
+                            <span class="badge">PDF</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Stratégie réseaux sociaux 2025</h4>
+                            <p>Optimisez votre présence sur les réseaux</p>
+                            <div class="product-footer">
+                                <span class="price">8 000 Ar</span>
+                                <button class="btn-buy" data-product="Stratégie réseaux sociaux">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Templates -->
+            <div id="templates" class="category">
+                <h3><i class="fas fa-palette"></i> Templates</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Canva+Pack" alt="Pack Canva" loading="lazy">
+                            <span class="badge">Canva</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Pack Canva - 50 templates</h4>
+                            <p>Posts Instagram, stories, flyers et plus</p>
+                            <div class="product-footer">
+                                <span class="price">8 000 Ar</span>
+                                <button class="btn-buy" data-product="Pack Canva">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=PowerPoint+Pro" alt="Template PowerPoint" loading="lazy">
+                            <span class="badge">PPT</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Template Présentation Pro</h4>
+                            <p>PowerPoint moderne pour entreprises</p>
+                            <div class="product-footer">
+                                <span class="price">6 000 Ar</span>
+                                <button class="btn-buy" data-product="Template PowerPoint">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Notion+Dashboard" alt="Template Notion" loading="lazy">
+                            <span class="badge">Notion</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Dashboard Notion - Gestion Projet</h4>
+                            <p>Organisez vos projets efficacement</p>
+                            <div class="product-footer">
+                                <span class="price">5 000 Ar</span>
+                                <button class="btn-buy" data-product="Dashboard Notion">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Excel+Template" alt="Template Excel" loading="lazy">
+                            <span class="badge">Excel</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Template Excel - Gestion financière</h4>
+                            <p>Suivez vos finances facilement</p>
+                            <div class="product-footer">
+                                <span class="price">4 000 Ar</span>
+                                <button class="btn-buy" data-product="Template Excel">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formations -->
+            <div id="formations" class="category">
+                <h3><i class="fas fa-video"></i> Formations vidéo</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Formation+Excel" alt="Formation Excel" loading="lazy">
+                            <span class="badge">Vidéo</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Formation Excel - Débutant à Expert</h4>
+                            <p>10h de vidéos + exercices pratiques</p>
+                            <div class="product-footer">
+                                <span class="price">45 000 Ar</span>
+                                <button class="btn-buy" data-product="Formation Excel">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=DaVinci+Resolve" alt="Formation DaVinci" loading="lazy">
+                            <span class="badge">Vidéo</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Montage vidéo sur DaVinci Resolve</h4>
+                            <p>De l'installation à l'export final</p>
+                            <div class="product-footer">
+                                <span class="price">55 000 Ar</span>
+                                <button class="btn-buy" data-product="Formation DaVinci">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=WordPress" alt="Formation WordPress" loading="lazy">
+                            <span class="badge">Vidéo</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Création de site avec WordPress</h4>
+                            <p>De zéro à site professionnel</p>
+                            <div class="product-footer">
+                                <span class="price">40 000 Ar</span>
+                                <button class="btn-buy" data-product="Formation WordPress">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logiciels -->
+            <div id="logiciels" class="category">
+                <h3><i class="fas fa-code"></i> Logiciels</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Gestion+Projet" alt="Logiciel gestion projet" loading="lazy">
+                            <span class="badge">Logiciel</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Outil de gestion de projet</h4>
+                            <p>Interface simple pour suivre vos tâches</p>
+                            <div class="product-footer">
+                                <span class="price">25 000 Ar</span>
+                                <button class="btn-buy" data-product="Logiciel gestion projet">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Automation" alt="Logiciel automation" loading="lazy">
+                            <span class="badge">Logiciel</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Outil d'automatisation marketing</h4>
+                            <p>Automatisez vos campagnes emails</p>
+                            <div class="product-footer">
+                                <span class="price">35 000 Ar</span>
+                                <button class="btn-buy" data-product="Logiciel automation">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Musique -->
+            <div id="musique" class="category">
+                <h3><i class="fas fa-music"></i> Musique & Sons</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Royalty+Free" alt="Pack sons" loading="lazy">
+                            <span class="badge">Audio</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Pack Royalty Free - 50 sons</h4>
+                            <p>Musique libre de droits pour vos projets</p>
+                            <div class="product-footer">
+                                <span class="price">20 000 Ar</span>
+                                <button class="btn-buy" data-product="Pack sons royalty free">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Sound+Effects" alt="Effets sonores" loading="lazy">
+                            <span class="badge">Audio</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Pack Effets Sonores - 200 sons</h4>
+                            <p>Pour vidéos, jeux et podcasts</p>
+                            <div class="product-footer">
+                                <span class="price">15 000 Ar</span>
+                                <button class="btn-buy" data-product="Pack effets sonores">Acheter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div id="services" class="category">
+                <h3><i class="fas fa-concierge-bell"></i> Services numériques</h3>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Redaction+SEO" alt="Rédaction SEO" loading="lazy">
+                            <span class="badge">Service</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Rédaction d'articles SEO</h4>
+                            <p>Articles optimisés pour le référencement</p>
+                            <div class="product-footer">
+                                <span class="price">Sur devis</span>
+                                <button class="btn-buy" data-product="Rédaction SEO">Demander</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Montage+Video" alt="Montage vidéo" loading="lazy">
+                            <span class="badge">Service</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Montage vidéo professionnel</h4>
+                            <p>Montage, effets, transition, sous-titres</p>
+                            <div class="product-footer">
+                                <span class="price">Sur devis</span>
+                                <button class="btn-buy" data-product="Montage vidéo">Demander</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://placehold.co/600x400/2c3e50/ffffff?text=Creation+Logo" alt="Création logo" loading="lazy">
+                            <span class="badge">Service</span>
+                        </div>
+                        <div class="product-info">
+                            <h4>Création de logo professionnel</h4>
+                            <p>Design unique pour votre marque</p>
+                            <div class="product-footer">
+                                <span class="price">Sur devis</span>
+                                <button class="btn-buy" data-product="Création logo">Demander</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <p>Pour acheter un produit ou obtenir plus d'informations, contactez-nous directement :</p>
+            <div class="contact-cards">
+                <a href="tel:+261388517134" class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <span>Appel direct</span>
+                    <strong>038 85 171 34</strong>
+                </a>
+                <a href="https://wa.me/261388517134" target="_blank" rel="noopener" class="contact-card whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                    <strong>038 85 171 34</strong>
+                </a>
+                <a href="sms:+261388517134" class="contact-card">
+                    <i class="fas fa-sms"></i>
+                    <span>Message direct</span>
+                    <strong>038 85 171 34</strong>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DigitalStore - Tous droits réservés</p>
+            <p>Contact : <a href="tel:+261388517134">038 85 171 34</a></p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="buyModal" class="modal" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <span class="close-modal" aria-label="Fermer">&times;</span>
+            <div class="modal-icon">
+                <i class="fas fa-shopping-cart"></i>
+            </div>
+            <h3>Confirmation d'achat</h3>
+            <p>Vous souhaitez acheter :</p>
+            <h4 id="modalProductName">Nom du produit</h4>
+            <div class="modal-contact">
+                <p>Contactez-nous directement pour finaliser votre achat :</p>
+                <div class="modal-buttons">
+                    <a href="tel:+261388517134" class="modal-btn call">
+                        <i class="fas fa-phone"></i> Appeler
+                    </a>
+                    <a href="https://wa.me/261388517134" target="_blank" rel="noopener" class="modal-btn whatsapp">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="sms:+261388517134" class="modal-btn sms">
+                        <i class="fas fa-sms"></i> SMS
+                    </a>
+                </div>
+            </div>
+            <button class="modal-close-btn" id="modalCloseBtn">Fermer</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
